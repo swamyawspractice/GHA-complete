@@ -13,9 +13,9 @@ jobs:
       - name: print ravi
         run: echo "going to miss ravi in january"
   onpush1:
-  runs-on: ubuntu-latest
-  steps:
-    - name: yash
+    runs-on: ubuntu-latest
+    steps:
+     - name: yash
       run: echo "missing yash bhai"
   onpush-1:
     runs-on: ubuntu-latest
