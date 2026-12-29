@@ -24,7 +24,7 @@ jobs:
     - name: update image tag in deployment.yaml
       run: |
         SHORT_SHA=${GITHUB_SHA::7}
-        yq e '.spec.template.spec.containers[0].image = "swasinkatreddi/my-app:'"$SHORT_SHA"'"' -i deployment.yaml
+        yq e '.spec.template.spec.containers[0].image = "swasinkatreddi/my-app:'"$SHORT_SHA"'"' -i ./k8s/deployment.yaml
     - name: github configuratiom
       run: |
         git config user.name "github-actions[bot]"
