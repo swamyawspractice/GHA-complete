@@ -1,6 +1,6 @@
 apiVersion: apps/v1
 kind: Deployment
-metadata: 
+metadata:
   name: my-app-deployment
   labels:
     app: my-app
@@ -12,11 +12,15 @@ spec:
     template:
       metadata:
         name: my-pod
-        labels: 
+        labels:
           app: my-app
       spec:
-          containers:
-            - name: my-app-container
-              image: swasinkatreddi/my-app:12345
-              ports:
-                - containerPort: 8080
+        containers:
+          - name: my-app-container
+            image: swasinkatreddi/my-app:12345
+            ports:
+              - containerPort: 8080
+  template:
+    spec:
+      containers:
+        - image: swasinkatreddi/my-app:20778cf
