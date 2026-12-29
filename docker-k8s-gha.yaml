@@ -23,7 +23,8 @@ jobs:
           sudo chmod +x /usr/bin/yq
     - name: update image tag in deployment.yaml
       run: |
-        yq e '.spec.template.spec.containers[0].image = "swasinkatreddi/my-app:${GITHUB_SHA::7}"' -i deployment.yaml
+        SHORT_SHA=${GITHUB_SHA::7}
+        yq e '.spec.template.spec.containers[0].image = "swasinkatreddi/my-app:${SHORT_SHA}"' -i deployment.yaml
     - name: github configuratiom
       run: |
         git config user.name "github-actions[bot]"
