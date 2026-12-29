@@ -2,8 +2,8 @@ name: complete pipeline
 on: workflow_dispatch
 jobs:
   swasin:
-  runs-on: ubuntu-latest
-  steps:
+   runs-on: ubuntu-latest
+   steps:
     - name: git checkout
       uses: actions/checkout@v4
     - name: build image
